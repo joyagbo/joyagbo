@@ -1,7 +1,7 @@
 <!-- Header banner -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3FB950,100:1F6FEB&height=180&section=header&text=Hi,%20I'm%20Joy%20👋&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20%7C%20Automation%20Specialist&descSize=18&descAlignY=58" alt="Joy Agbo banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3FB950,100:1F6FEB&height=180&section=header&text=Hi,%20I'm%20Joy%20👋&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20%7C%20AIAutomation%20Specialist&descSize=18&descAlignY=58" alt="Joy Agbo banner" />
 
 <a href="https://github.com/joyagbo">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=3FB950&center=true&vCenter=true&width=520&lines=Building+reliable+backend+systems;Crafting+APIs+with+Node.js;Automating+the+boring+stuff;Always+up+for+a+good+collab+%F0%9F%A4%9D" alt="Typing animation" />
